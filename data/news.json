@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-11-28T14:16:10.827694+00:00",
+  "updatedAt": "2026-11-28T21:47:14.094426+00:00",
   "news": [
+    {
+      "id": "852dce40f0757d74f7d3",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "publishedAt": "2026-11-28T19:06:11+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "2a43ff83a0960ad17429",
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "publishedAt": "2026-11-28T18:01:02+00:00",
+      "category": "market",
+      "importance": "medium"
+    },
+    {
+      "id": "f89dfe6a7737fe7f5075",
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "publishedAt": "2026-11-28T17:01:02+00:00",
+      "category": "usdt",
+      "importance": "high"
+    },
+    {
+      "id": "8cc13e4cc8a357ba9717",
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "publishedAt": "2026-11-28T16:01:54+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
     {
       "id": "700a6622481c46211739",
       "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -1055,50 +1099,6 @@
       "url": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
       "publishedAt": "2026-11-25T16:07:35+00:00",
       "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "9594b4e12d084f32c8fb",
-      "title": "EU bank watchdog seeks European Commission rules for crypto firms offering DeFi lending",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/11/25/eu-bank-watchdog-seeks-european-commission-rules-for-crypto-firms-offering-defi-lending",
-      "publishedAt": "2026-11-25T16:02:31+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "5b2c69e1c4e9b508f82c",
-      "title": "Ukrainian lawmakers pass crypto tax and regulation bill expected to bring in $330 million",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/25/ukrainian-lawmakers-pass-crypto-tax-and-regulation-bill-expected-to-bring-in-usd330-million",
-      "publishedAt": "2026-11-25T16:02:07+00:00",
-      "category": "regulation",
-      "importance": "low"
-    },
-    {
-      "id": "cec908de6457c3ef7f5c",
-      "title": "Crypto Long & Short: Bitcoin investors can’t keep ignoring Japan",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/11/25/crypto-long-and-short-bitcoin-investors-can-t-keep-ignoring-japan",
-      "publishedAt": "2026-11-25T15:59:44+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "1625890d9d9fdd8ae266",
-      "title": "South Korean crypto exchange Bithumb warns of phishing after deeper October breach probe",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/11/25/south-korean-crypto-exchange-bithumb-warns-of-phishing-after-deeper-october-breach-probe",
-      "publishedAt": "2026-11-25T14:47:17+00:00",
-      "category": "security",
       "importance": "high"
     }
   ]
