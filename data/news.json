@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-29T03:03:42.394904+00:00",
+  "updatedAt": "2026-11-29T12:01:46.470190+00:00",
   "news": [
+    {
+      "id": "e55886b6fb0e68d83fc5",
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-29T10:38:00+00:00",
+      "category": "usdt",
+      "importance": "high"
+    },
     {
       "id": "852dce40f0757d74f7d3",
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
@@ -1089,17 +1100,6 @@
       "publishedAt": "2026-11-25T16:52:50+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "624394d30a2606b2f81b",
-      "title": "Ukraine Passes Law to Legalize and Tax Its Crypto Market From July 2027",
-      "summary": "The law taxes crypto profits at 18% plus a 5% military levy, cuts the rate for older holdings and puts stablecoins under the central bank.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383962/ukraine-passes-law-to-legalize-and-tax-its-crypto-market-from-july-2027",
-      "publishedAt": "2026-11-25T16:07:35+00:00",
-      "category": "usdt",
-      "importance": "high"
     }
   ]
 }
