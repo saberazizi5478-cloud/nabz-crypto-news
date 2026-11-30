@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-11-30T02:13:52.761680+00:00",
+  "updatedAt": "2026-11-30T11:48:45.657841+00:00",
   "news": [
+    {
+      "id": "a70a6ca5ce0d177b8f9e",
+      "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
+      "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+      "publishedAt": "2026-11-30T11:34:13+00:00",
+      "category": "market",
+      "importance": "high"
+    },
+    {
+      "id": "c39e11b8daf82c30f69d",
+      "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+      "publishedAt": "2026-11-30T11:30:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "f2ae7ee3fbda9279845f",
+      "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+      "summary": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-30T11:16:39+00:00",
+      "category": "exchange",
+      "importance": "medium"
+    },
+    {
+      "id": "f872344cb5a1fee43c33",
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "publishedAt": "2026-11-30T10:29:56+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "7287eebfa177c1fce145",
+      "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+      "summary": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-30T10:19:57+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "a01a6f30a743d992e061",
+      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "publishedAt": "2026-11-30T09:59:46+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "ec3a26a26a8576c5ae47",
+      "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+      "summary": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-30T09:56:39+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "159d65a4dbdd6e96097c",
+      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-30T09:09:56+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "e56f50c39bdc9bea5a54",
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-30T04:44:54+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "9eea46efa90449f672c9",
+      "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+      "publishedAt": "2026-11-30T04:15:23+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "0e898d1d423a37fdf8ea",
       "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
@@ -990,116 +1100,6 @@
       "publishedAt": "2026-11-26T04:24:45+00:00",
       "category": "regulation",
       "importance": "high"
-    },
-    {
-      "id": "9d8c9620989ab6a09739",
-      "title": "AI labs likely sitting on cryptography ‘bombshells,’ computer scientist says",
-      "summary": "AI is driving a massive wave of mathematical breakthroughs which could have implications for cryptography.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ai-labs-likely-sitting-on-cryptography-bombshells-computer-scientist-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-26T01:33:20+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "6a0d48f224034997efda",
-      "title": "Switzerland clears 57 jurisdictions for crypto tax data sharing",
-      "summary": "The move paves the way for Switzerland to exchange crypto tax data with foreign authorities starting in 2028 as part of a global effort to combat tax evasion.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/switzerland-clears-57-jurisdictions-crypto-tax-data-sharing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-25T21:53:38+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "f401e220aa5102444931",
-      "title": "Braiins warns of Bitcoin mining attacks affecting over 1,000 sites",
-      "summary": "Bitcoin mining pool operator Braiins warned that attackers are exploiting unsecured connections to hijack miners’ computing power and potentially steal rewards.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/braiins-warns-bitcoin-mining-attacks-affecting-1000-sites?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-25T21:22:19+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "e5a8de5817a73b362b65",
-      "title": "The 1Password Breach Didn’t Touch Your Vault. The Phishing Emails Might",
-      "summary": "An attacker compromised an employee’s GitHub account to reach 1Password’s backend and copy customer names and emails, but the company says vault contents, encryption keys and your Secret Key were never exposed.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384002/1password-breach-vaults-phishing-emails",
-      "publishedAt": "2026-11-25T21:16:02+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "b880ff1d948a8eadaa70",
-      "title": "Why ECB collateral eligibility could boost demand for tokenized bonds",
-      "summary": "Past ECB decisions offer clues to the value of using bonds as collateral, while US derivatives exchanges face a different calculation over their Bitcoin holdings.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/why-ecb-collateral-eligibility-could-boost-demand-tokenized-bonds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-25T21:11:39+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "4a7caddbd98ff0c60ae0",
-      "title": "Another Bitcoin Mining Firm Flags 'Hashrate Hijacking' Attacks That Reroute Rewards",
-      "summary": "Braiins says an attacker exploited the unencrypted Stratum V1 protocol and internet route hijacking to impersonate mining pools, striking over 1,000 sites in a single second.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
-      "publishedAt": "2026-11-25T20:36:03+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "82c5ffc414dde990159c",
-      "title": "What Is Artex? The AI Hacking Tool Linked to the US Spy Agency Breach",
-      "summary": "Microsoft says state-backed hackers and cybercriminals are using Artex to automate attacks with AI agents, exploiting familiar security flaws at speeds that leave defenders little time to respond or recover.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach",
-      "publishedAt": "2026-11-25T20:06:03+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "2eb13ea8d0cf206f3d06",
-      "title": "Nvidia to Pay $290 Million to Settle Long-Running Crypto Mining Revenue Lawsuit",
-      "summary": "The proposed cash settlement would resolve a shareholder suit alleging the chipmaker hid how much of its 2017-2018 gaming revenue came from crypto miners.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/383994/nvidia-290-million-settle-crypto-mining-disclosure-lawsuit",
-      "publishedAt": "2026-11-25T19:28:54+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "dc23c1a37032c1fff4f3",
-      "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-      "summary": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-25T18:54:51+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "bfe04c031d4b63437fe1",
-      "title": "French Senate blocks new crypto tax and wallet list critics called a kidnapping risk",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/25/french-senate-blocks-new-crypto-tax-and-wallet-list-critics-called-a-kidnapping-risk",
-      "publishedAt": "2026-11-25T18:24:47+00:00",
-      "category": "market",
-      "importance": "low"
     }
   ]
 }
