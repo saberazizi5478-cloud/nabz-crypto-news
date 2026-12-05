@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-05T01:24:31.483702+00:00",
+  "updatedAt": "2026-12-05T09:49:09.854135+00:00",
   "news": [
+    {
+      "id": "b9b280dffacfb6e427ac",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "a8c192207e3a4e41c4e6",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-05T07:46:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "47917069d28d93b3a4ce",
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "publishedAt": "2026-12-05T02:11:09+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "e3b985aae093bac53ecb",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "publishedAt": "2026-12-05T01:33:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "20824eade5e92997b46f",
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -1056,50 +1100,6 @@
       "publishedAt": "2026-12-02T20:36:04+00:00",
       "category": "regulation",
       "importance": "high"
-    },
-    {
-      "id": "b5140dc6c2e2adf85298",
-      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-      "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-02T20:18:37+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "a534b9c7ffea1798c453",
-      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-      "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-02T19:54:42+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "da232ba3e772a7ba3653",
-      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
-      "publishedAt": "2026-12-02T19:48:01+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "8d010def50fe1c599307",
-      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-      "summary": "The legislation marks the fourth postponement of South Korea’s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-02T19:13:27+00:00",
-      "category": "regulation",
-      "importance": "low"
     }
   ]
 }
