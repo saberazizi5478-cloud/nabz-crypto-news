@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-05T09:49:09.854135+00:00",
+  "updatedAt": "2026-12-05T18:47:52.248919+00:00",
   "news": [
+    {
+      "id": "712e2e2cde3d950e1a14",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "publishedAt": "2026-12-05T17:56:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "ddda99cc32901aecb806",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "publishedAt": "2026-12-05T16:10:48+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "c6d133cbfcf65ce44834",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "publishedAt": "2026-12-05T14:28:51+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "bce3635f8acbde2580b8",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-05T14:23:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "e57ad7ed872833236100",
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "publishedAt": "2026-12-05T14:01:04+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "59e47cbf5ab2eab9b654",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "publishedAt": "2026-12-05T13:00:00+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "f4daeabab8b83e56c91b",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-05T10:23:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
     {
       "id": "b9b280dffacfb6e427ac",
       "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
@@ -1023,83 +1100,6 @@
       "publishedAt": "2026-12-03T05:45:09+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "6c6b61815d01f9a256e6",
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "publishedAt": "2026-12-03T05:14:43+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "160df9f1fff9a5bd93d8",
-      "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-      "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-      "publishedAt": "2026-12-02T22:16:02+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "06754b18c9535db76410",
-      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-      "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-02T22:04:48+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "41f213fee009f8d33138",
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-      "summary": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-02T21:46:10+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "4826edaec9f9d1ce5f1e",
-      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
-      "summary": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-02T21:33:40+00:00",
-      "category": "market",
-      "importance": "medium"
-    },
-    {
-      "id": "18db30a70694b0191c93",
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-      "publishedAt": "2026-12-02T21:16:04+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "4d6247b3609081520d3b",
-      "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-      "summary": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-      "publishedAt": "2026-12-02T20:36:04+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
