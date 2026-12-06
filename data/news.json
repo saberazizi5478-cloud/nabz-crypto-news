@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-06T08:55:29.503955+00:00",
+  "updatedAt": "2026-12-06T17:56:22.621073+00:00",
   "news": [
+    {
+      "id": "af07b2adae7906c89b95",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "publishedAt": "2026-12-06T16:31:23+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "0273589d0d08a039fe8b",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "publishedAt": "2026-12-06T16:01:03+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "3400aa3263a0f5a792d1",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "publishedAt": "2026-12-06T15:18:20+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "99586301007ca93ef9e2",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-06T14:00:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "f7518f4a1cda123591b5",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "publishedAt": "2026-12-06T11:37:58+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "1589492e47aaa80c89a5",
       "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
@@ -1043,61 +1098,6 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-03T09:13:18+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "c37ba94075eb73350bb9",
-      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-      "publishedAt": "2026-12-03T08:56:27+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "37a2d57fb1fe0cbf948e",
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-03T08:21:03+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "cb0cf08b67b6ae1de9dc",
-      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "publishedAt": "2026-12-03T07:28:07+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "9d86134d768bcf283862",
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "publishedAt": "2026-12-03T06:46:21+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "57573ea4cdd848ecbcbf",
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are “less likely than not” but not zero.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-03T05:46:06+00:00",
       "category": "market",
       "importance": "low"
     }
