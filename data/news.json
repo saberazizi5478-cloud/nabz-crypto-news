@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-07T00:18:07.206608+00:00",
+  "updatedAt": "2026-12-07T09:00:04.659094+00:00",
   "news": [
+    {
+      "id": "75b6493b9c55c0d1833f",
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-07T08:40:22+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "98e930aef893d53eb599",
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-07T06:00:11+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "e0db1d0ec7c04d24d0e8",
+      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+      "publishedAt": "2026-12-07T05:27:16+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "10315c3037bd9c46c92b",
+      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
+      "publishedAt": "2026-12-07T05:15:43+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "74e1bf41bc70ed300f47",
+      "title": "XRP Ledger tests quantum-safe security without restarting its network",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
+      "publishedAt": "2026-12-07T05:02:08+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "a75db2103fa1ca4f8932",
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "publishedAt": "2026-12-07T04:39:32+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "12e9af290213417aec91",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-07T00:57:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
     {
       "id": "37e62c71d445c43579e8",
       "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
@@ -1023,83 +1100,6 @@
       "publishedAt": "2026-12-03T12:02:13+00:00",
       "category": "btc",
       "importance": "high"
-    },
-    {
-      "id": "15a5d7be39eb6ce10424",
-      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-      "publishedAt": "2026-12-03T11:48:26+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "4af12a4ed39f8e2a1dc3",
-      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-      "summary": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-      "publishedAt": "2026-12-03T11:28:20+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "3c21215a083132cf92d7",
-      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
-      "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-03T11:23:21+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "27f77c6042e0b3ac0adf",
-      "title": "South Korea delays crypto income tax for fourth time",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-      "publishedAt": "2026-12-03T11:18:48+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "b94ba7b6e2e8423d34f9",
-      "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-      "summary": "ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-      "publishedAt": "2026-12-03T11:11:40+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "aaf32088fba630adcb99",
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "publishedAt": "2026-12-03T10:27:34+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "37bbf3cfc2f30220a763",
-      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-      "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-      "publishedAt": "2026-12-03T10:12:22+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
