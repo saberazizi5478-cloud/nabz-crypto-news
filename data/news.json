@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-06T17:56:22.621073+00:00",
+  "updatedAt": "2026-12-07T00:18:07.206608+00:00",
   "news": [
+    {
+      "id": "37e62c71d445c43579e8",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-06T23:49:31+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "7301da982e0469e60a48",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-06T23:18:18+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "bfe90749afd23b939075",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "publishedAt": "2026-12-06T19:30:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "af07b2adae7906c89b95",
       "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
@@ -1066,39 +1099,6 @@
       "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
       "publishedAt": "2026-12-03T10:12:22+00:00",
       "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "a3b37a8fa10f5c1da7a0",
-      "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "publishedAt": "2026-12-03T10:00:49+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "5b4b5f6f7f92ce5c2de9",
-      "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-      "summary": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-      "publishedAt": "2026-12-03T09:20:35+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "9a6b2410469fc1c8b021",
-      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-      "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-03T09:13:18+00:00",
-      "category": "market",
       "importance": "low"
     }
   ]
