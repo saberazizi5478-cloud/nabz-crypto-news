@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-08T20:35:11.661248+00:00",
+  "updatedAt": "2026-12-09T05:06:39.964567+00:00",
   "news": [
+    {
+      "id": "20269b6f2110e92fd012",
+      "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+      "publishedAt": "2026-12-09T04:14:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "6529630b6c14b1eff79b",
+      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+      "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-09T03:20:41+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "add4674f89c04daef66f",
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+      "publishedAt": "2026-12-09T02:17:02+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "8ce9bad9aec64b0dde1e",
+      "title": "Anthropic restricts frontier AI models from code-breaking research",
+      "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-09T01:27:31+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "ddc571dab27ff861e69e",
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "publishedAt": "2026-12-08T23:40:16+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "60a8f1cd57d723bcd269",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-08T23:35:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "f95960ba7f34ef7f62a1",
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "publishedAt": "2026-12-08T22:50:56+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "af3bc793d77332467578",
+      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "publishedAt": "2026-12-08T21:46:03+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "79bd8a3f0838185705a4",
+      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+      "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-08T21:19:13+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "f6553b6fc22bb32a1b23",
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "publishedAt": "2026-12-08T20:36:02+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "8e0c7489114c4c233204",
       "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
@@ -11,6 +121,17 @@
       "publishedAt": "2026-12-08T19:36:24+00:00",
       "category": "usdt",
       "importance": "medium"
+    },
+    {
+      "id": "c6a658e62ae2342e1979",
+      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+      "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+      "publishedAt": "2026-12-08T19:16:03+00:00",
+      "category": "btc",
+      "importance": "low"
     },
     {
       "id": "a3d1fcf32930a381c46a",
@@ -33,6 +154,17 @@
       "publishedAt": "2026-12-08T18:14:25+00:00",
       "category": "market",
       "importance": "medium"
+    },
+    {
+      "id": "4a1d423f162acbaa0474",
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "publishedAt": "2026-12-08T17:54:43+00:00",
+      "category": "btc",
+      "importance": "low"
     },
     {
       "id": "03fc43e301f7a2e86cde",
@@ -65,6 +197,17 @@
       "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-08T16:18:59+00:00",
       "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "155e07e1f9abbc8ba359",
+      "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+      "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+      "publishedAt": "2026-12-08T16:17:19+00:00",
+      "category": "btc",
       "importance": "high"
     },
     {
@@ -123,6 +266,17 @@
       "importance": "low"
     },
     {
+      "id": "06b6a8c16c8623c0a823",
+      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+      "summary": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+      "publishedAt": "2026-12-08T14:01:02+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
       "id": "93f9e35960d434910ea9",
       "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
       "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
@@ -152,6 +306,17 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-08T13:30:00+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "430d1e319cda2a051c09",
+      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+      "summary": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+      "publishedAt": "2026-12-08T13:18:00+00:00",
       "category": "btc",
       "importance": "high"
     },
@@ -266,6 +431,17 @@
       "importance": "high"
     },
     {
+      "id": "1c0ddd8961fd500456a2",
+      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+      "summary": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+      "publishedAt": "2026-12-08T10:52:16+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
       "id": "26c8f57b6d2fe58b63e5",
       "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
       "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
@@ -274,6 +450,17 @@
       "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-08T10:31:57+00:00",
       "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "2a385a3d74c99c4f35cc",
+      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+      "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+      "publishedAt": "2026-12-08T10:12:57+00:00",
+      "category": "security",
       "importance": "high"
     },
     {
@@ -913,193 +1100,6 @@
       "publishedAt": "2026-12-07T05:27:16+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "10315c3037bd9c46c92b",
-      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
-      "publishedAt": "2026-12-07T05:15:43+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "74e1bf41bc70ed300f47",
-      "title": "XRP Ledger tests quantum-safe security without restarting its network",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
-      "publishedAt": "2026-12-07T05:02:08+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "a75db2103fa1ca4f8932",
-      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-      "publishedAt": "2026-12-07T04:39:32+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "12e9af290213417aec91",
-      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-07T00:57:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "37e62c71d445c43579e8",
-      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-      "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-06T23:49:31+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "7301da982e0469e60a48",
-      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-      "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-06T23:18:18+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "bfe90749afd23b939075",
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "publishedAt": "2026-12-06T19:30:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "af07b2adae7906c89b95",
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "publishedAt": "2026-12-06T16:31:23+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "0273589d0d08a039fe8b",
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "publishedAt": "2026-12-06T16:01:03+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "3400aa3263a0f5a792d1",
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "publishedAt": "2026-12-06T15:18:20+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "99586301007ca93ef9e2",
-      "title": "France’s DeFi liability proposal could leave platforms paying",
-      "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-06T14:00:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "f7518f4a1cda123591b5",
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "publishedAt": "2026-12-06T11:37:58+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "1589492e47aaa80c89a5",
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-06T07:40:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "712e2e2cde3d950e1a14",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "publishedAt": "2026-12-05T17:56:00+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "ddda99cc32901aecb806",
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "publishedAt": "2026-12-05T16:10:48+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "c6d133cbfcf65ce44834",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "publishedAt": "2026-12-05T14:28:51+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "bce3635f8acbde2580b8",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-05T14:23:00+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
