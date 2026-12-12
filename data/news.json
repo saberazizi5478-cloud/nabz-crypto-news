@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-11T18:16:17.800082+00:00",
+  "updatedAt": "2026-12-12T09:45:45.025389+00:00",
   "news": [
+    {
+      "id": "e5db60a1c915440be2fc",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-12T09:13:00+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "402d4cbd259602a62cb2",
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-12T06:44:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "bec7ef08ca2fbba27975",
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "publishedAt": "2026-12-11T23:38:01+00:00",
+      "category": "market",
+      "importance": "medium"
+    },
+    {
+      "id": "f47c7a8be830c945a49e",
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "summary": "Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-11T21:52:25+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "e52c1b0541504378b2db",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-11T21:32:38+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "b9f97b8ec64b9174bf2b",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-11T19:59:39+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "0f8b7a6eeeb75b9f0d9f",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+      "publishedAt": "2026-12-11T19:29:53+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "edff49c25088d9ceb56a",
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
@@ -1023,83 +1100,6 @@
       "publishedAt": "2026-12-09T12:06:00+00:00",
       "category": "security",
       "importance": "high"
-    },
-    {
-      "id": "dd3b5e049a756bf76e57",
-      "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-      "publishedAt": "2026-12-09T11:54:09+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "380c93a1cd70926e7bf2",
-      "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
-      "publishedAt": "2026-12-09T11:09:22+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "72dc3049771618522fc9",
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T11:05:16+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "9ead3dce238fbcc73866",
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T10:51:03+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "811915511cf03e66d24b",
-      "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
-      "publishedAt": "2026-12-09T10:21:15+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "29488266493931a326aa",
-      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-      "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T10:01:29+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "c814acaf6ffe9430f1eb",
-      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-      "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-      "publishedAt": "2026-12-09T09:49:02+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
