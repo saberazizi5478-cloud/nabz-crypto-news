@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-13T01:36:55.184194+00:00",
+  "updatedAt": "2026-12-13T15:03:54.757567+00:00",
   "news": [
+    {
+      "id": "283d313c70b3620c4810",
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "publishedAt": "2026-12-13T15:01:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "390fdab61302324c2103",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-13T10:11:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
     {
       "id": "ba117c4fdb409399e5a9",
       "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
@@ -1078,28 +1100,6 @@
       "publishedAt": "2026-12-09T14:16:46+00:00",
       "category": "btc",
       "importance": "high"
-    },
-    {
-      "id": "81da3afe8fdeed4bc990",
-      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-      "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-      "publishedAt": "2026-12-09T13:40:05+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "789eda3f39a11b8191da",
-      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-      "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T13:30:00+00:00",
-      "category": "btc",
-      "importance": "medium"
     }
   ]
 }
