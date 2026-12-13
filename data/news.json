@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-12T09:45:45.025389+00:00",
+  "updatedAt": "2026-12-13T01:36:55.184194+00:00",
   "news": [
+    {
+      "id": "ba117c4fdb409399e5a9",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "publishedAt": "2026-12-12T18:55:27+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "b0605348e1342c6a731c",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "publishedAt": "2026-12-12T17:43:48+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "d745298b6c53eb8b35c2",
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "publishedAt": "2026-12-12T17:16:39+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "38db87aa01df386040a3",
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "publishedAt": "2026-12-12T16:55:48+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "1f0e104b5c89d33079a5",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "publishedAt": "2026-12-12T15:01:03+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "7796255494384171bddd",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "publishedAt": "2026-12-12T13:38:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "181ba37cdaf4fd8edef6",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-12T12:02:00+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
     {
       "id": "e5db60a1c915440be2fc",
       "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
@@ -1023,83 +1100,6 @@
       "publishedAt": "2026-12-09T13:30:00+00:00",
       "category": "btc",
       "importance": "medium"
-    },
-    {
-      "id": "c71b8ea9993ef106fa6e",
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-      "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T13:30:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "8b2a80c13a0d8d68e4c2",
-      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-      "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
-      "publishedAt": "2026-12-09T13:23:41+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "4121e86bc365d34b9be2",
-      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-      "publishedAt": "2026-12-09T13:13:39+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "27b0cfb7feb1cb10b4a0",
-      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-      "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
-      "publishedAt": "2026-12-09T13:02:58+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "8af43c1fbb032a65a350",
-      "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-      "publishedAt": "2026-12-09T13:02:02+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "5b89e3eb748c0e7d3294",
-      "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
-      "publishedAt": "2026-12-09T12:25:59+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "1c3e002b77924943498f",
-      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-      "summary": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-      "publishedAt": "2026-12-09T12:06:00+00:00",
-      "category": "security",
-      "importance": "high"
     }
   ]
 }
