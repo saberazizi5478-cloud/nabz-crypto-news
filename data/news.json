@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-13T15:03:54.757567+00:00",
+  "updatedAt": "2026-12-14T05:42:05.351548+00:00",
   "news": [
+    {
+      "id": "e30edc7c0953721d6751",
+      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+      "publishedAt": "2026-12-14T05:16:13+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "743b6111a930b637bb99",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "summary": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-14T02:25:13+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "9145b004567e5641d81f",
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-14T00:02:43+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "3793577bf2960b475172",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-13T23:16:27+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "cf7e35b0a717550e1851",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "publishedAt": "2026-12-13T19:30:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "54c99493ebad62dc71bd",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "publishedAt": "2026-12-13T17:56:09+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "ca978c54042e3b6a866c",
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "publishedAt": "2026-12-13T17:32:11+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "37996659f7cf7c152000",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "publishedAt": "2026-12-13T15:31:17+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "bb6d0a93e36e8af8f7e4",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "publishedAt": "2026-12-13T15:29:42+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "283d313c70b3620c4810",
       "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
@@ -999,105 +1098,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
       "publishedAt": "2026-12-09T17:19:04+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "4c7a3b55759e35c90cfe",
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-      "publishedAt": "2026-12-09T17:14:15+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "bc98c676c7bf8e7e1885",
-      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
-      "publishedAt": "2026-12-09T17:09:04+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "e0f2fb990cbe3d44e206",
-      "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-      "publishedAt": "2026-12-09T17:01:14+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "133e69830e2f790e65cc",
-      "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-      "publishedAt": "2026-12-09T16:34:25+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "c91f762010c86352fd2b",
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T16:27:50+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "f83e2991b3442f720eaf",
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-      "summary": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "publishedAt": "2026-12-09T16:16:03+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "35178419b8ce112eaf30",
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-      "publishedAt": "2026-12-09T15:56:52+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "fa59a52675a2efe2cf17",
-      "title": "Polymarket says secured funds and pledges top fundraising target",
-      "summary": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T14:41:15+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "9efd452fa877c828ba45",
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-09T14:16:46+00:00",
       "category": "btc",
       "importance": "high"
     }
