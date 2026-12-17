@@ -1,6 +1,127 @@
 {
-  "updatedAt": "2026-12-17T14:39:05.833585+00:00",
+  "updatedAt": "2026-12-17T19:23:37.641240+00:00",
   "news": [
+    {
+      "id": "3efe9068214c759e619f",
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "publishedAt": "2026-12-17T18:46:03+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "d10a8e0b0b49b55ac201",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T18:45:33+00:00",
+      "category": "usdt",
+      "importance": "high"
+    },
+    {
+      "id": "7e70896a4e5a13c27dba",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "publishedAt": "2026-12-17T18:01:58+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "168b390388c88cd3a7a2",
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "publishedAt": "2026-12-17T18:00:00+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "7107fe8fb713f882089d",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T17:35:38+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "697124b89eb1b80997fd",
+      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+      "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T17:12:06+00:00",
+      "category": "regulation",
+      "importance": "low"
+    },
+    {
+      "id": "b69d47e18f6ed41fafba",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "publishedAt": "2026-12-17T17:06:05+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "1012734363c5ccb5a59e",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "publishedAt": "2026-12-17T16:26:58+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "a04b11fcafd9c2737e69",
+      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "publishedAt": "2026-12-17T16:11:38+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "a9e8aa329331f8bebe92",
+      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "publishedAt": "2026-12-17T16:09:17+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "d6687d03eb7d0ec3f0f1",
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "publishedAt": "2026-12-17T15:27:34+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "cf764b22d50962824fbb",
       "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
@@ -979,127 +1100,6 @@
       "publishedAt": "2026-12-14T18:00:00+00:00",
       "category": "usdt",
       "importance": "low"
-    },
-    {
-      "id": "e1b98bae816d3948e2e4",
-      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-      "summary": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-      "publishedAt": "2026-12-14T17:46:03+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "ec80d13f1421fe6caa59",
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "summary": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T17:27:42+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "833a7a1c645daebc14d6",
-      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-      "summary": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-      "publishedAt": "2026-12-14T17:21:18+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "abe2a49af47b46ab1409",
-      "title": "In the age of AI, cryptography cannot stand still",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-      "publishedAt": "2026-12-14T16:33:08+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "224eff9811dd67eb76e6",
-      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-      "summary": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-      "publishedAt": "2026-12-14T16:23:12+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "2f73b974d04762ae7af7",
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-      "publishedAt": "2026-12-14T15:09:46+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "20d181fcafedcd61161d",
-      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "publishedAt": "2026-12-14T14:00:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "dd13cdb41f64cd14f3e4",
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "summary": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-      "publishedAt": "2026-12-14T13:28:36+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "dab0596c91107176d8e2",
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T13:22:54+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "b117b9bb4fda0d3fd879",
-      "title": "Morning Minute: Washington Turns AI on the Hackers",
-      "summary": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-      "publishedAt": "2026-12-14T13:03:28+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "8218aa3b7f551275a1c5",
-      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T13:00:03+00:00",
-      "category": "usdt",
-      "importance": "high"
     }
   ]
 }
