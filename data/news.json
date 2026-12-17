@@ -1,6 +1,127 @@
 {
-  "updatedAt": "2026-12-17T07:20:47.279372+00:00",
+  "updatedAt": "2026-12-17T14:39:05.833585+00:00",
   "news": [
+    {
+      "id": "cf764b22d50962824fbb",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T14:00:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "9d399698f50450c0c43a",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T13:13:17+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "edf6f9f7949a8edc75fc",
+      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "publishedAt": "2026-12-17T13:00:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "6f84f5b7d1cc9a524530",
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T13:00:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "c07845d2b32403ad07b7",
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T12:30:46+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "69d682b85a68db40cac9",
+      "title": "Bitcoin's scariest signal is here and it has a bullish history",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "publishedAt": "2026-12-17T12:22:17+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "6edba6ba02a1e198259b",
+      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+      "publishedAt": "2026-12-17T11:06:15+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "eb5fbc0cd63a0adc35f5",
+      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+      "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T10:51:54+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "06957825159afbf5fb59",
+      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+      "publishedAt": "2026-12-17T09:38:54+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "35b64adecb1ebc63a4d9",
+      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+      "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T09:26:02+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "141008f3c6c64109d756",
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T08:17:35+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "6156b77afd698914e96c",
       "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
@@ -979,127 +1100,6 @@
       "publishedAt": "2026-12-14T13:00:03+00:00",
       "category": "usdt",
       "importance": "high"
-    },
-    {
-      "id": "3d1d2ed340458b3997e5",
-      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "summary": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
-      "publishedAt": "2026-12-14T12:20:45+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "dac3f57bc4b073c4cb03",
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "summary": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T11:49:54+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "6510e0f5a47a0bd4598d",
-      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-      "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-      "publishedAt": "2026-12-14T11:28:37+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "e1dc59cac1d618b9ec98",
-      "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-      "summary": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-      "publishedAt": "2026-12-14T11:08:52+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "8ea3f24f4ee248f36a61",
-      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-      "publishedAt": "2026-12-14T10:54:44+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "f9862d2fb8dd66464521",
-      "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-      "summary": "Bitwise’s planned listings coincide with Borsa Italiana’s opening of crypto-linked investment products to retail investors on Jan. 11.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T10:50:07+00:00",
-      "category": "market",
-      "importance": "medium"
-    },
-    {
-      "id": "4adc3735a953ba076dd8",
-      "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
-      "summary": "SBI and Kbank will explore yen- and won-denominated stablecoins for cross-border payments between two of Asia’s largest economies.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T10:25:49+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "f85ad4134f6bbf9dc2c8",
-      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-      "publishedAt": "2026-12-14T10:16:02+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "ac8c96fcbd8aca595d93",
-      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-      "publishedAt": "2026-12-14T10:09:04+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "5971b9015e7e76da0e05",
-      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-      "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T08:13:59+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "f6e7d7459410d7c55542",
-      "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
-      "publishedAt": "2026-12-14T07:54:15+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
