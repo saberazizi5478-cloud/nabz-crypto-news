@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-17T00:57:14.093341+00:00",
+  "updatedAt": "2026-12-17T07:20:47.279372+00:00",
   "news": [
+    {
+      "id": "6156b77afd698914e96c",
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-17T05:14:29+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "23d34233f8cf1f36e710",
       "title": "SEC staff says certain DeFi lending activities don’t require registration",
@@ -1089,17 +1100,6 @@
       "publishedAt": "2026-12-14T07:54:15+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "7f0db23f0c9339ea2386",
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-      "summary": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T07:36:02+00:00",
-      "category": "btc",
-      "importance": "high"
     }
   ]
 }
