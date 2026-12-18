@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-18T20:34:00.596641+00:00",
+  "updatedAt": "2026-12-18T23:55:30.433650+00:00",
   "news": [
+    {
+      "id": "182ca08196fce6b445d4",
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "summary": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T22:05:48+00:00",
+      "category": "exchange",
+      "importance": "high"
+    },
+    {
+      "id": "4a8f91aac55aed944867",
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "publishedAt": "2026-12-18T21:36:02+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "4fcde2da4ca2a1001b5c",
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T21:31:21+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "df5701d50ff779ec7a5c",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T21:09:22+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "e568cd5039d6d5fa2e01",
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T20:49:01+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "319cd91e6e6043549fa2",
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T20:42:03+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "9005e282445d76f52353",
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "publishedAt": "2026-12-18T19:36:02+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "cf0a15c78b09cabf9f01",
       "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
@@ -13,6 +90,17 @@
       "importance": "low"
     },
     {
+      "id": "26930cbc94d10adb17f1",
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "publishedAt": "2026-12-18T17:52:03+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
       "id": "0cf35f833a51dfa97812",
       "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
@@ -20,6 +108,17 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-18T17:40:44+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "54d24a2395f620d5b2e1",
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "publishedAt": "2026-12-18T17:08:44+00:00",
       "category": "btc",
       "importance": "low"
     },
@@ -1001,105 +1100,6 @@
       "publishedAt": "2026-12-15T18:46:03+00:00",
       "category": "regulation",
       "importance": "high"
-    },
-    {
-      "id": "e2a00096eae2d7aeaecb",
-      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-      "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T18:19:39+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "b55052b85592fc93ad50",
-      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-      "publishedAt": "2026-12-15T18:16:03+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "2f9a06e91ab35a9e926d",
-      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-      "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T18:03:32+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "a6fd4ea987cb37990279",
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "publishedAt": "2026-12-15T17:43:48+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "da1bfe816a3d03ba1a9a",
-      "title": "Google Cloud shuts down blockchain node services amid institutional push",
-      "summary": "The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T17:38:26+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "e99458f62656cd435e46",
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "publishedAt": "2026-12-15T17:29:27+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "07a336f1d2969b4b40e2",
-      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-      "summary": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-      "publishedAt": "2026-12-15T17:15:36+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "53227c0febf2f1642c00",
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-      "publishedAt": "2026-12-15T17:03:53+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "a84172c7d39564febca7",
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-      "publishedAt": "2026-12-15T15:54:09+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
