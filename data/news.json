@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-18T15:48:10.696287+00:00",
+  "updatedAt": "2026-12-18T20:34:00.596641+00:00",
   "news": [
+    {
+      "id": "cf0a15c78b09cabf9f01",
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+      "publishedAt": "2026-12-18T19:02:37+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "0cf35f833a51dfa97812",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T17:40:44+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "03d814c4b95cca049117",
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
@@ -1076,28 +1098,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
       "publishedAt": "2026-12-15T15:54:09+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "6ac2ca9f1e60180bc16a",
-      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "summary": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-      "publishedAt": "2026-12-15T14:01:02+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "64c42824691feb9a9285",
-      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-      "summary": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-      "publishedAt": "2026-12-15T13:38:39+00:00",
       "category": "btc",
       "importance": "low"
     }
