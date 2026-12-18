@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-18T02:23:33.665047+00:00",
+  "updatedAt": "2026-12-18T08:51:12.912566+00:00",
   "news": [
+    {
+      "id": "4c2206c8808a9e1f08aa",
+      "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "publishedAt": "2026-12-18T07:52:10+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "180c7bd7498b26bc4408",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T07:24:15+00:00",
+      "category": "usdt",
+      "importance": "high"
+    },
+    {
+      "id": "fc80c4bc5f0b44cceece",
+      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
+      "publishedAt": "2026-12-18T05:30:56+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "5714ab53042ebd5fdb7c",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T04:43:46+00:00",
+      "category": "regulation",
+      "importance": "medium"
+    },
     {
       "id": "bdbec764cdcf24595d91",
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
@@ -1056,50 +1100,6 @@
       "publishedAt": "2026-12-15T10:40:27+00:00",
       "category": "btc",
       "importance": "high"
-    },
-    {
-      "id": "a6b7158e80f466159177",
-      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-      "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T09:48:27+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "c8e041dbd68442b1f96f",
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T07:49:13+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "0f76301dbf470abe66f4",
-      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-      "summary": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T05:38:11+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "e08f51902015473a91b2",
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-      "publishedAt": "2026-12-15T04:42:43+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
