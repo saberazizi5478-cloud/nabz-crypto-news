@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-17T23:07:06.505080+00:00",
+  "updatedAt": "2026-12-18T02:23:33.665047+00:00",
   "news": [
+    {
+      "id": "bdbec764cdcf24595d91",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T01:45:14+00:00",
+      "category": "exchange",
+      "importance": "medium"
+    },
+    {
+      "id": "ba87208005c96c7a01b4",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-18T00:18:02+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "d63a5b9a034a03d16349",
       "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -1078,28 +1100,6 @@
       "publishedAt": "2026-12-15T04:42:43+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "25bd2c11193a24af2f94",
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T01:43:07+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "d36f1fa3ed1abf198b91",
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-14T23:39:02+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
