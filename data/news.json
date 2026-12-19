@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-19T11:02:22.901242+00:00",
+  "updatedAt": "2026-12-19T15:55:52.861381+00:00",
   "news": [
+    {
+      "id": "e006fcb29d4f78517b11",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "publishedAt": "2026-12-19T13:00:00+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "d72ea9b9daa7ca76fecc",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "publishedAt": "2026-12-19T12:39:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "182ca08196fce6b445d4",
       "title": "Binance restricts KuCoin transactions following EU sanctions",
@@ -1076,28 +1098,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
       "publishedAt": "2026-12-15T19:16:03+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "fd39b334c87c8fe1815a",
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T19:10:43+00:00",
-      "category": "market",
-      "importance": "medium"
-    },
-    {
-      "id": "3b3904474075ea496809",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "publishedAt": "2026-12-15T18:46:03+00:00",
       "category": "regulation",
       "importance": "high"
     }
