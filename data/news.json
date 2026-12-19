@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-19T15:55:52.861381+00:00",
+  "updatedAt": "2026-12-19T19:51:23.763241+00:00",
   "news": [
+    {
+      "id": "a8d37921a3d4dc70e231",
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "publishedAt": "2026-12-19T15:01:03+00:00",
+      "category": "market",
+      "importance": "medium"
+    },
     {
       "id": "e006fcb29d4f78517b11",
       "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
@@ -1087,17 +1098,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
       "publishedAt": "2026-12-15T20:26:28+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "237fd3809e2a965bca70",
-      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-      "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-      "publishedAt": "2026-12-15T19:16:03+00:00",
       "category": "regulation",
       "importance": "high"
     }
