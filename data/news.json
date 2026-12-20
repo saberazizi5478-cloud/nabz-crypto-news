@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T01:57:45.873504+00:00",
+  "updatedAt": "2026-12-20T08:15:46.279626+00:00",
   "news": [
+    {
+      "id": "11007efaf68de76e3e3e",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-20T07:43:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "a8d37921a3d4dc70e231",
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -1088,17 +1099,6 @@
       "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-15T20:44:48+00:00",
       "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "258830f5168955af9552",
-      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-      "publishedAt": "2026-12-15T20:26:28+00:00",
-      "category": "regulation",
       "importance": "high"
     }
   ]
