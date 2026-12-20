@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-20T18:53:43.319388+00:00",
+  "updatedAt": "2026-12-20T22:28:08.283855+00:00",
   "news": [
+    {
+      "id": "a1603e6fed6be8b39a6c",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "publishedAt": "2026-12-20T22:21:27+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "958623f1882022f77020",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-20T19:00:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "018e4b98285c0ba6d3c4",
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -1078,28 +1100,6 @@
       "publishedAt": "2026-12-16T01:55:33+00:00",
       "category": "market",
       "importance": "low"
-    },
-    {
-      "id": "9ea6dcad53e81d180c67",
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T22:02:20+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "1d199bbd535832394b7a",
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-15T21:47:40+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
