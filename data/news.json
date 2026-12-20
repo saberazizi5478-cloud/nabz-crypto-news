@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T14:39:20.020129+00:00",
+  "updatedAt": "2026-12-20T18:53:43.319388+00:00",
   "news": [
+    {
+      "id": "018e4b98285c0ba6d3c4",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "publishedAt": "2026-12-20T15:01:04+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
     {
       "id": "9f62d1ffe17e03812c50",
       "title": "How the fight against financial crime is helping criminals",
@@ -1087,17 +1098,6 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-15T21:47:40+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "9570e67e5f74cea2cfc7",
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "publishedAt": "2026-12-15T21:19:08+00:00",
       "category": "regulation",
       "importance": "high"
     }
