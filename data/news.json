@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-20T22:28:08.283855+00:00",
+  "updatedAt": "2026-12-21T01:34:55.109681+00:00",
   "news": [
+    {
+      "id": "301a342073658448c071",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "publishedAt": "2026-12-21T00:22:02+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "a1603e6fed6be8b39a6c",
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -1088,17 +1099,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
       "publishedAt": "2026-12-16T03:20:01+00:00",
       "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "4a3d79751cbb60bc2d04",
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T01:55:33+00:00",
-      "category": "market",
       "importance": "low"
     }
   ]
