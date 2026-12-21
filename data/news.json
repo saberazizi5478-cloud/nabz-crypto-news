@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-21T01:34:55.109681+00:00",
+  "updatedAt": "2026-12-21T07:56:05.382665+00:00",
   "news": [
+    {
+      "id": "12686ebdf1de19ac47fb",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "publishedAt": "2026-12-21T05:56:45+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "be399ecd779f406d9760",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+      "publishedAt": "2026-12-21T05:16:41+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "94f1b3ced2eb48e115aa",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-21T03:52:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "e04e931d0a0c6f103e50",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-21T01:32:03+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
     {
       "id": "301a342073658448c071",
       "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
@@ -1056,50 +1100,6 @@
       "publishedAt": "2026-12-16T10:26:07+00:00",
       "category": "market",
       "importance": "high"
-    },
-    {
-      "id": "afb937adfca0828999a8",
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T10:05:34+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "a3e2555813d9a27ee089",
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T08:43:09+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "11c61505282e02b06f9e",
-      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-      "summary": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-16T04:32:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "4757a32625f41591dfa5",
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-      "publishedAt": "2026-12-16T03:20:01+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
