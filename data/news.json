@@ -1,6 +1,193 @@
 {
-  "updatedAt": "2026-12-22T07:05:16.309760+00:00",
+  "updatedAt": "2026-12-22T15:01:40.613818+00:00",
   "news": [
+    {
+      "id": "2e6515f6049d3896cb2e",
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "summary": "Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T14:04:58+00:00",
+      "category": "usdt",
+      "importance": "medium"
+    },
+    {
+      "id": "4cb3f7c66a87055469eb",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "publishedAt": "2026-12-22T13:42:49+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "1e3ac97e48e7ee0498e8",
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T13:32:19+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "f461a40d4ccc0491ba0d",
+      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "publishedAt": "2026-12-22T13:06:49+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "73826691de4badf85664",
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T13:00:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "75eb7f25e9c04be29ec4",
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "publishedAt": "2026-12-22T12:58:36+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "912dd2beac6598ee39ac",
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "publishedAt": "2026-12-22T12:56:57+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "e688861b158e53fa3676",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "publishedAt": "2026-12-22T12:23:21+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "586fa7b3540047538adc",
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T12:21:50+00:00",
+      "category": "market",
+      "importance": "high"
+    },
+    {
+      "id": "8a97e8cf86de8f86f903",
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T12:01:57+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "1536bb08a04236076d20",
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T11:40:44+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "fa65c3a8c9abf04070ff",
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T10:14:15+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "e74400513628a384251e",
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "publishedAt": "2026-12-22T10:05:07+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "1e2a81a80bc3e21b77d7",
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "publishedAt": "2026-12-22T09:32:09+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "1074f934efb6d43d6f79",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T09:27:56+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "b55fd3939fb357f52e93",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "publishedAt": "2026-12-22T08:10:47+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "fc178e590c9efb7e9434",
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "publishedAt": "2026-12-22T07:55:26+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "a3e5445ed79da0800782",
       "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
@@ -913,193 +1100,6 @@
       "publishedAt": "2026-12-17T20:05:06+00:00",
       "category": "regulation",
       "importance": "high"
-    },
-    {
-      "id": "3efe9068214c759e619f",
-      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
-      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
-      "publishedAt": "2026-12-17T18:46:03+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "d10a8e0b0b49b55ac201",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T18:45:33+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "7e70896a4e5a13c27dba",
-      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-      "publishedAt": "2026-12-17T18:01:58+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "168b390388c88cd3a7a2",
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "publishedAt": "2026-12-17T18:00:00+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "7107fe8fb713f882089d",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T17:35:38+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "697124b89eb1b80997fd",
-      "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-      "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T17:12:06+00:00",
-      "category": "regulation",
-      "importance": "low"
-    },
-    {
-      "id": "b69d47e18f6ed41fafba",
-      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
-      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
-      "publishedAt": "2026-12-17T17:06:05+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "1012734363c5ccb5a59e",
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "publishedAt": "2026-12-17T16:26:58+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "a04b11fcafd9c2737e69",
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-      "publishedAt": "2026-12-17T16:11:38+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "a9e8aa329331f8bebe92",
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "publishedAt": "2026-12-17T16:09:17+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "d6687d03eb7d0ec3f0f1",
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "publishedAt": "2026-12-17T15:27:34+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "cf764b22d50962824fbb",
-      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T14:00:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "9d399698f50450c0c43a",
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T13:13:17+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "edf6f9f7949a8edc75fc",
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "publishedAt": "2026-12-17T13:00:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "6f84f5b7d1cc9a524530",
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T13:00:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "c07845d2b32403ad07b7",
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "summary": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T12:30:46+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "69d682b85a68db40cac9",
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "publishedAt": "2026-12-17T12:22:17+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
