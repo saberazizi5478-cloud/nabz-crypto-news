@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-22T15:01:40.613818+00:00",
+  "updatedAt": "2026-12-22T20:52:31.578263+00:00",
   "news": [
+    {
+      "id": "9861acc5b1e6c44364e2",
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T20:29:20+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "ae8eb3c8f3388d1df2e6",
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T19:45:13+00:00",
+      "category": "regulation",
+      "importance": "low"
+    },
+    {
+      "id": "63937d0821f45d7f156b",
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T19:22:24+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "98b20481e2ee9bcf14fb",
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T19:09:44+00:00",
+      "category": "usdt",
+      "importance": "high"
+    },
+    {
+      "id": "58dde54844ba7746d897",
+      "title": "Five of the Best-Performing Crypto Stocks of 2026",
+      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+      "publishedAt": "2026-12-22T19:01:02+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "4b1d899655340723d366",
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T17:15:35+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "a3108c2186fb8bbc9077",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "publishedAt": "2026-12-22T16:39:20+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "2e82860622263787659c",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "publishedAt": "2026-12-22T16:28:39+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "e1e4e7b7e8bf0e34bf4b",
+      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+      "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+      "publishedAt": "2026-12-22T16:01:02+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "d3dde49dfee18fdec4eb",
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "publishedAt": "2026-12-22T15:18:13+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "2e6515f6049d3896cb2e",
       "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
@@ -990,116 +1100,6 @@
       "publishedAt": "2026-12-18T01:45:14+00:00",
       "category": "exchange",
       "importance": "medium"
-    },
-    {
-      "id": "ba87208005c96c7a01b4",
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T00:18:02+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "d63a5b9a034a03d16349",
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-      "publishedAt": "2026-12-17T22:59:41+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "ed70e1854c354386b943",
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "publishedAt": "2026-12-17T22:41:13+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "cfcc3fd5eb2bedfa3b51",
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T22:02:28+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "5a01b2e7cca8506e396c",
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "publishedAt": "2026-12-17T21:47:02+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "b4ccce4aa1d8d357e3bf",
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T21:44:08+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "c65ae1879468dd896732",
-      "title": "Japan’s megabanks near stablecoin trading approval: Report",
-      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T20:55:43+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "f3092ed9d5352c3601ff",
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "publishedAt": "2026-12-17T20:44:33+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "44bf88214e83f15c1414",
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "publishedAt": "2026-12-17T20:05:41+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "cdc7cef00240114ac2ee",
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T20:05:06+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
