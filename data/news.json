@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-22T00:41:39.626147+00:00",
+  "updatedAt": "2026-12-22T07:05:16.309760+00:00",
   "news": [
+    {
+      "id": "a3e5445ed79da0800782",
+      "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "publishedAt": "2026-12-22T06:27:57+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "3c988b331dadd5494832",
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+      "publishedAt": "2026-12-22T05:28:05+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "6df4f01f60bbcb62ed49",
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+      "publishedAt": "2026-12-22T05:21:53+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "d25aea8cc7dbb7e96ba0",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T03:36:21+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
     {
       "id": "9cd27ab3e06d59d64588",
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
@@ -1056,50 +1100,6 @@
       "publishedAt": "2026-12-17T12:22:17+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "6edba6ba02a1e198259b",
-      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-      "publishedAt": "2026-12-17T11:06:15+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "eb5fbc0cd63a0adc35f5",
-      "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-      "summary": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T10:51:54+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "06957825159afbf5fb59",
-      "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "publishedAt": "2026-12-17T09:38:54+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "35b64adecb1ebc63a4d9",
-      "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-      "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-17T09:26:02+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
