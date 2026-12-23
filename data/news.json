@@ -1,6 +1,149 @@
 {
-  "updatedAt": "2026-12-23T07:53:47.014383+00:00",
+  "updatedAt": "2026-12-23T15:49:47.669107+00:00",
   "news": [
+    {
+      "id": "63fb6cc71a235fac4603",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "publishedAt": "2026-12-23T14:34:13+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "63aee0580371f50ef1f3",
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "publishedAt": "2026-12-23T13:16:26+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "d83eb72d546283361cee",
+      "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "publishedAt": "2026-12-23T12:56:21+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "5d2bde95daa1e69eaf3d",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T12:30:44+00:00",
+      "category": "market",
+      "importance": "medium"
+    },
+    {
+      "id": "b8cf19615ad9f1d1907e",
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "publishedAt": "2026-12-23T12:09:01+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "9d2f773d77ea7f75ae11",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T11:46:08+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "cb15fb79f791b52ad1e6",
+      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "publishedAt": "2026-12-23T11:38:12+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "f224fd79861919761a7a",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "publishedAt": "2026-12-23T11:05:30+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "196579f4b930e607534c",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T11:00:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "5cefa024af9abab2cd2c",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T10:44:56+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "8304c3220728c2658a94",
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "publishedAt": "2026-12-23T10:43:50+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "8d7e0f9bc297f1da0a7b",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T09:38:14+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "3eba7f614f53062296db",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T09:00:17+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "a1cbfc42d8b88966bb5c",
       "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
@@ -957,149 +1100,6 @@
       "publishedAt": "2026-12-18T19:36:02+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "cf0a15c78b09cabf9f01",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "publishedAt": "2026-12-18T19:02:37+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "26930cbc94d10adb17f1",
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "publishedAt": "2026-12-18T17:52:03+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "0cf35f833a51dfa97812",
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T17:40:44+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "54d24a2395f620d5b2e1",
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "publishedAt": "2026-12-18T17:08:44+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "03d814c4b95cca049117",
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T14:35:31+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "5b4f70a7591b0f476afc",
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-      "publishedAt": "2026-12-18T13:18:36+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "4872ec1f52541c57623e",
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "publishedAt": "2026-12-18T12:55:58+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "0506085e1297c3fd79d2",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "publishedAt": "2026-12-18T12:22:40+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "ab180b96157d92efdbbc",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T12:00:07+00:00",
-      "category": "market",
-      "importance": "medium"
-    },
-    {
-      "id": "912fbab9cd41730dbccf",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "publishedAt": "2026-12-18T11:40:30+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "1e43545648d7c0ab7643",
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T11:03:17+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "56bf09ce3191ae656169",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "publishedAt": "2026-12-18T10:37:46+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "1b3e2029f4429b756d8e",
-      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-      "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-      "publishedAt": "2026-12-18T10:31:02+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
