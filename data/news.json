@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-23T01:26:35.921313+00:00",
+  "updatedAt": "2026-12-23T07:53:47.014383+00:00",
   "news": [
+    {
+      "id": "a1cbfc42d8b88966bb5c",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "publishedAt": "2026-12-23T06:43:02+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "cb950ede6a63827d1246",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "publishedAt": "2026-12-23T06:02:31+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "b7a056691fb3fd6991ab",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "publishedAt": "2026-12-23T05:21:39+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "641db674999156ba7bf2",
       "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
@@ -1066,39 +1099,6 @@
       "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
       "publishedAt": "2026-12-18T10:31:02+00:00",
       "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "9ed03646e3ca386695f9",
-      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T09:54:19+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "4c2206c8808a9e1f08aa",
-      "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "publishedAt": "2026-12-18T07:52:10+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "180c7bd7498b26bc4408",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T07:24:15+00:00",
-      "category": "usdt",
       "importance": "high"
     }
   ]
