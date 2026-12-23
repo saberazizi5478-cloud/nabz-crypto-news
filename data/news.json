@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-22T20:52:31.578263+00:00",
+  "updatedAt": "2026-12-23T01:26:35.921313+00:00",
   "news": [
+    {
+      "id": "641db674999156ba7bf2",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-23T00:55:18+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "8745b19612a4c38fcf74",
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-22T23:02:28+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "b88b3f063d4a4f77c4b5",
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "publishedAt": "2026-12-22T22:04:29+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
     {
       "id": "9861acc5b1e6c44364e2",
       "title": "Gemini expands prediction market business as crypto trading slows",
@@ -1067,39 +1100,6 @@
       "publishedAt": "2026-12-18T07:24:15+00:00",
       "category": "usdt",
       "importance": "high"
-    },
-    {
-      "id": "fc80c4bc5f0b44cceece",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "publishedAt": "2026-12-18T05:30:56+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "5714ab53042ebd5fdb7c",
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T04:43:46+00:00",
-      "category": "regulation",
-      "importance": "medium"
-    },
-    {
-      "id": "bdbec764cdcf24595d91",
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-18T01:45:14+00:00",
-      "category": "exchange",
-      "importance": "medium"
     }
   ]
 }
