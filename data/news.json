@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-24T16:33:07.891010+00:00",
+  "updatedAt": "2026-12-24T21:37:06.345109+00:00",
   "news": [
+    {
+      "id": "4649183fd9f8e40c3c74",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-24T18:00:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "219347d90e6f7a5d4f91",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-24T17:31:54+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "15c12fd20c3bd7082f5f",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-24T16:26:00+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "13f797ba0314f9d4618c",
       "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
@@ -1065,39 +1098,6 @@
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
       "publishedAt": "2026-12-21T05:16:41+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "94f1b3ced2eb48e115aa",
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T03:52:03+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "e04e931d0a0c6f103e50",
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-      "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T01:32:03+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "301a342073658448c071",
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-      "publishedAt": "2026-12-21T00:22:02+00:00",
       "category": "btc",
       "importance": "low"
     }
