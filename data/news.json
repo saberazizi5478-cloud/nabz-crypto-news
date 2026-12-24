@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-24T08:55:33.540423+00:00",
+  "updatedAt": "2026-12-24T16:33:07.891010+00:00",
   "news": [
+    {
+      "id": "13f797ba0314f9d4618c",
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "publishedAt": "2026-12-24T16:01:02+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "409ce89a0d13a8639d86",
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "publishedAt": "2026-12-24T13:17:43+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "b2d10dde78b764bf8f7f",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-24T12:24:16+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "bbbfb749978b8a669207",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-24T10:56:22+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "e234d41844ec9e9838b7",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-24T09:08:08+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "0d7b59e2fd21de2de1ec",
       "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
@@ -1044,61 +1099,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
       "publishedAt": "2026-12-21T00:22:02+00:00",
       "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "a1603e6fed6be8b39a6c",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "publishedAt": "2026-12-20T22:21:27+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "958623f1882022f77020",
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-20T19:00:00+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "018e4b98285c0ba6d3c4",
-      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-      "publishedAt": "2026-12-20T15:01:04+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "9f62d1ffe17e03812c50",
-      "title": "How the fight against financial crime is helping criminals",
-      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-20T14:00:00+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "3258cc31ae9cff12b5f8",
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-20T11:53:00+00:00",
-      "category": "market",
       "importance": "low"
     }
   ]
