@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-25T09:04:48.394670+00:00",
+  "updatedAt": "2026-12-25T16:38:03.366816+00:00",
   "news": [
+    {
+      "id": "4aa1a2ac26e1257b4016",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T16:04:58+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "c2b00e21273af5f66fc1",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "publishedAt": "2026-12-25T16:01:04+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "dd265b9549c60e3686bf",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "publishedAt": "2026-12-25T15:00:00+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "ed1b2807dea14921235a",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "publishedAt": "2026-12-25T14:24:30+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "eba74a5dee01c7da9980",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T13:31:41+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "e1da5b242f1700ac3a1c",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "publishedAt": "2026-12-25T13:00:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "681ae567f699e6195f69",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "publishedAt": "2026-12-25T12:30:00+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "4b31de7b4559def41e94",
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "publishedAt": "2026-12-25T11:30:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "48dfb405c0efd1083d66",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T09:42:25+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "04c178ae50cfadfaf57a",
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -999,105 +1098,6 @@
       "source": "Decrypt",
       "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
       "publishedAt": "2026-12-21T13:27:48+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "243bf05a519f8f98e9b9",
-      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-      "summary": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T12:53:55+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "406494e5dc5424ac75f2",
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "publishedAt": "2026-12-21T12:49:28+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "cb2b7dfb9870d777cd55",
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "publishedAt": "2026-12-21T12:48:18+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "5066c2fc905b7e8b3249",
-      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "summary": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T12:14:52+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "435577613dd72571ff34",
-      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-      "publishedAt": "2026-12-21T12:02:08+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "edb49aad3b8b3c6d17f1",
-      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-      "publishedAt": "2026-12-21T10:37:09+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "fe3784be2083480e90c3",
-      "title": "US Senate confirms four new SEC, CFTC commissioners",
-      "summary": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T10:32:11+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "d654568be5757afc81cf",
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T10:08:20+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "a3bfc1e1a2b8e980c885",
-      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-      "publishedAt": "2026-12-21T10:02:30+00:00",
       "category": "btc",
       "importance": "low"
     }
