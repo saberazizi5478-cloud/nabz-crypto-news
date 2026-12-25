@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-25T01:53:55.020112+00:00",
+  "updatedAt": "2026-12-25T09:04:48.394670+00:00",
   "news": [
+    {
+      "id": "04c178ae50cfadfaf57a",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T08:44:07+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "38ed12f7d189e1e1d42d",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "publishedAt": "2026-12-25T06:45:19+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "a056ab97d7438dfbfc61",
+      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "publishedAt": "2026-12-25T06:12:21+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "905a3b843f9aefbce573",
       "title": "6 of the biggest crypto security questions this year",
@@ -1066,39 +1099,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
       "publishedAt": "2026-12-21T10:02:30+00:00",
       "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "e435716ff97de8e12b2e",
-      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-      "publishedAt": "2026-12-21T09:18:10+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "5963af34ba36560ccfac",
-      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-      "summary": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T09:00:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "12686ebdf1de19ac47fb",
-      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-      "publishedAt": "2026-12-21T05:56:45+00:00",
-      "category": "exchange",
       "importance": "low"
     }
   ]
