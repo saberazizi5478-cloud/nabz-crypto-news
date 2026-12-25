@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-25T16:38:03.366816+00:00",
+  "updatedAt": "2026-12-25T21:38:37.935404+00:00",
   "news": [
+    {
+      "id": "5ea782f5509fcefadbae",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "publishedAt": "2026-12-25T18:01:02+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "709b31141c871dcd60a0",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T18:00:00+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "33db26e2fa97dc313e06",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "publishedAt": "2026-12-25T17:00:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "4aa1a2ac26e1257b4016",
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -1066,39 +1099,6 @@
       "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-21T13:51:00+00:00",
       "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "91ff2cf3f47f8eb31c8e",
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "publishedAt": "2026-12-21T13:35:36+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "f91980d1188cd3bc50f1",
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T13:28:07+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "707e90abedac9f1284db",
-      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-      "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-      "publishedAt": "2026-12-21T13:27:48+00:00",
-      "category": "btc",
       "importance": "low"
     }
   ]
