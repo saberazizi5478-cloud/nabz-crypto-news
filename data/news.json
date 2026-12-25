@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T21:37:06.345109+00:00",
+  "updatedAt": "2026-12-25T01:53:55.020112+00:00",
   "news": [
+    {
+      "id": "905a3b843f9aefbce573",
+      "title": "6 of the biggest crypto security questions this year",
+      "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-25T01:49:00+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
     {
       "id": "4649183fd9f8e40c3c74",
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
@@ -1088,17 +1099,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
       "publishedAt": "2026-12-21T05:56:45+00:00",
       "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "be399ecd779f406d9760",
-      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-      "publishedAt": "2026-12-21T05:16:41+00:00",
-      "category": "btc",
       "importance": "low"
     }
   ]
