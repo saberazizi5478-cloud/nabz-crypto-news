@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-26T08:43:31.348845+00:00",
+  "updatedAt": "2026-12-26T15:20:11.618627+00:00",
   "news": [
+    {
+      "id": "9359f8c7195d96206b81",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "publishedAt": "2026-12-26T12:30:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "db54ef1857067a76d4e4",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "2edbf53892fff3b2d456",
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -1078,28 +1100,6 @@
       "publishedAt": "2026-12-21T17:42:56+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "baf0df871675b9f822c8",
-      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T16:48:15+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "c573fae38a11a500871d",
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "publishedAt": "2026-12-21T14:28:41+00:00",
-      "category": "market",
-      "importance": "medium"
     }
   ]
 }
