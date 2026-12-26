@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-26T01:49:23.772817+00:00",
+  "updatedAt": "2026-12-26T08:43:31.348845+00:00",
   "news": [
+    {
+      "id": "2edbf53892fff3b2d456",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "publishedAt": "2026-12-26T02:00:00+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "d08ddaf0df5cfa132949",
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -1089,17 +1100,6 @@
       "publishedAt": "2026-12-21T14:28:41+00:00",
       "category": "market",
       "importance": "medium"
-    },
-    {
-      "id": "0598a30046caccbf557d",
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-      "publishedAt": "2026-12-21T13:59:30+00:00",
-      "category": "btc",
-      "importance": "high"
     }
   ]
 }
