@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-26T15:20:11.618627+00:00",
+  "updatedAt": "2026-12-26T19:44:46.325100+00:00",
   "news": [
+    {
+      "id": "e3422f223132efad914b",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-26T18:00:00+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "3fabaaaac2a45a5557e3",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "publishedAt": "2026-12-26T17:30:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "9359f8c7195d96206b81",
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
@@ -1078,28 +1100,6 @@
       "publishedAt": "2026-12-21T18:26:41+00:00",
       "category": "regulation",
       "importance": "high"
-    },
-    {
-      "id": "35c5636d7f481448c337",
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T17:42:56+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "fc17c4cfaa59400ac3d1",
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T17:42:56+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
