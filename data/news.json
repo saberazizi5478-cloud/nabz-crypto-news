@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T16:39:44.047730+00:00",
+  "updatedAt": "2026-12-27T21:05:46.453887+00:00",
   "news": [
+    {
+      "id": "a240c953bd6916d63573",
+      "title": "How to talk to journalists: State of Crypto",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "publishedAt": "2026-12-27T19:30:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "a53815b6a6dbfae2bcf3",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-27T18:00:00+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
     {
       "id": "545fb9e68f061a7ce111",
       "title": "The West is building walls. Build your plan B first",
@@ -1077,28 +1099,6 @@
       "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-21T20:38:35+00:00",
       "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "c798a8b7668a03f71279",
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "publishedAt": "2026-12-21T20:34:32+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "7caf93e89eacf488500d",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-      "impact": "خبر به یک یا چند آلت‌کوین مربوط است و ممکن است اثر آن به همان دارایی‌ها محدود باشد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T19:25:26+00:00",
-      "category": "altcoin",
       "importance": "low"
     }
   ]
