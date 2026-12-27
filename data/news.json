@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T09:29:37.916555+00:00",
+  "updatedAt": "2026-12-27T16:39:44.047730+00:00",
   "news": [
+    {
+      "id": "545fb9e68f061a7ce111",
+      "title": "The West is building walls. Build your plan B first",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-27T14:00:00+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "3a140430400acf292ecc",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-27T12:00:00+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
     {
       "id": "e3422f223132efad914b",
       "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -1078,28 +1100,6 @@
       "publishedAt": "2026-12-21T19:25:26+00:00",
       "category": "altcoin",
       "importance": "low"
-    },
-    {
-      "id": "f699ef6e80779cea5452",
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "publishedAt": "2026-12-21T19:01:03+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "51a1565857b490b55bba",
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-21T18:26:41+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
