@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-29T02:37:10.272820+00:00",
+  "updatedAt": "2026-12-29T10:04:27.461376+00:00",
   "news": [
+    {
+      "id": "72a58f799aaa23817db5",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T08:29:09+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "3350994548ea81b9971a",
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "publishedAt": "2026-12-29T07:05:23+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "83c40ffd025ded3ba6f0",
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "publishedAt": "2026-12-29T05:10:02+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "34a6dbf60e602a446233",
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T04:57:30+00:00",
+      "category": "usdt",
+      "importance": "high"
+    },
+    {
+      "id": "8ddb91c9151364a0d5b1",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "publishedAt": "2026-12-29T04:52:00+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
     {
       "id": "3eeca0e78b0d85bcc2dc",
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
@@ -1045,61 +1100,6 @@
       "publishedAt": "2026-12-23T00:55:18+00:00",
       "category": "regulation",
       "importance": "high"
-    },
-    {
-      "id": "8745b19612a4c38fcf74",
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-22T23:02:28+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "b88b3f063d4a4f77c4b5",
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "publishedAt": "2026-12-22T22:04:29+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "9861acc5b1e6c44364e2",
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-22T20:29:20+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "ae8eb3c8f3388d1df2e6",
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-22T19:45:13+00:00",
-      "category": "regulation",
-      "importance": "low"
-    },
-    {
-      "id": "63937d0821f45d7f156b",
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-22T19:22:24+00:00",
-      "category": "market",
-      "importance": "low"
     }
   ]
 }
