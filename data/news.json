@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-28T19:27:47.332060+00:00",
+  "updatedAt": "2026-12-29T02:37:10.272820+00:00",
   "news": [
+    {
+      "id": "3eeca0e78b0d85bcc2dc",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T00:20:45+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "4a350926f3c2d86d7f66",
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "publishedAt": "2026-12-28T22:12:01+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "c5b7b417ee198d3d612b",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-28T21:14:45+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "aad5197348daf3567dcc",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-28T20:56:12+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "62286eba10f2d6677ebc",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "publishedAt": "2026-12-28T20:34:24+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "fcb1aa288c38df5acff7",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-28T19:40:06+00:00",
+      "category": "market",
+      "importance": "medium"
+    },
     {
       "id": "9d776b758aace3a1cab7",
       "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
@@ -1034,72 +1100,6 @@
       "publishedAt": "2026-12-22T19:22:24+00:00",
       "category": "market",
       "importance": "low"
-    },
-    {
-      "id": "98b20481e2ee9bcf14fb",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-22T19:09:44+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "58dde54844ba7746d897",
-      "title": "Five of the Best-Performing Crypto Stocks of 2026",
-      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-      "publishedAt": "2026-12-22T19:01:02+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "4b1d899655340723d366",
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-22T17:15:35+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "a3108c2186fb8bbc9077",
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "publishedAt": "2026-12-22T16:39:20+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "2e82860622263787659c",
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "publishedAt": "2026-12-22T16:28:39+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "e1e4e7b7e8bf0e34bf4b",
-      "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-      "summary": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-      "publishedAt": "2026-12-22T16:01:02+00:00",
-      "category": "regulation",
-      "importance": "high"
     }
   ]
 }
