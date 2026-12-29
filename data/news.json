@@ -1,6 +1,127 @@
 {
-  "updatedAt": "2026-12-29T18:05:35.182802+00:00",
+  "updatedAt": "2026-12-29T23:42:55.737424+00:00",
   "news": [
+    {
+      "id": "3eb00b272d940b1dca27",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+      "impact": "خبر به یک یا چند آلت‌کوین مربوط است و ممکن است اثر آن به همان دارایی‌ها محدود باشد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T23:02:40+00:00",
+      "category": "altcoin",
+      "importance": "high"
+    },
+    {
+      "id": "d974e06282f8d1c19c9d",
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T22:12:43+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "78d353ed44267e473a79",
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T22:09:54+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "320874055e0c18c7ebbe",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T21:59:45+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "b8e7df0563aaea829bb1",
+      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+      "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+      "publishedAt": "2026-12-29T21:36:03+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "e4b4391959577ef08ecc",
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T21:25:13+00:00",
+      "category": "regulation",
+      "importance": "low"
+    },
+    {
+      "id": "4bcce2527c0faa6f8367",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T20:35:54+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "38ca4a9e260cb04c7ac6",
+      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+      "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+      "publishedAt": "2026-12-29T20:08:10+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "44914d5857c3d5383a36",
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+      "publishedAt": "2026-12-29T19:16:03+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "3cdbe458e2bdbb741141",
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+      "publishedAt": "2026-12-29T19:11:41+00:00",
+      "category": "exchange",
+      "importance": "high"
+    },
+    {
+      "id": "8a9da722673ca8332da5",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-29T19:07:10+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "7b654032c1b01c168fb7",
       "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
@@ -978,127 +1099,6 @@
       "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
       "publishedAt": "2026-12-24T05:28:15+00:00",
       "category": "altcoin",
-      "importance": "low"
-    },
-    {
-      "id": "c08f317c895dd4e68263",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-24T04:27:05+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "5d3f4deda7655b0ac1d8",
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-24T02:53:07+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "8b521a9bfdbda5013e7e",
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "publishedAt": "2026-12-23T21:01:03+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "8ac2b3f5c2be36285122",
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-      "publishedAt": "2026-12-23T20:01:02+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "94373d119846e8d71920",
-      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-      "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T19:00:13+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "ec71a9bee4c7fa769da4",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T18:08:28+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "7078f1d72fdb01dd0499",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T17:40:18+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "acc0934a907c08a008be",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-23T17:14:51+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "63fb6cc71a235fac4603",
-      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-      "publishedAt": "2026-12-23T14:34:13+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "63aee0580371f50ef1f3",
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-      "publishedAt": "2026-12-23T13:16:26+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "d83eb72d546283361cee",
-      "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
-      "publishedAt": "2026-12-23T12:56:21+00:00",
-      "category": "btc",
       "importance": "low"
     }
   ]
