@@ -1,6 +1,149 @@
 {
-  "updatedAt": "2026-12-30T11:21:14.979406+00:00",
+  "updatedAt": "2026-12-30T18:44:17.718471+00:00",
   "news": [
+    {
+      "id": "bacc8aa6b338108444e3",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "publishedAt": "2026-12-30T17:46:32+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "54d17525ea1a80d5d5ca",
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+      "impact": "خبر به یک یا چند آلت‌کوین مربوط است و ممکن است اثر آن به همان دارایی‌ها محدود باشد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "publishedAt": "2026-12-30T17:01:02+00:00",
+      "category": "altcoin",
+      "importance": "high"
+    },
+    {
+      "id": "4898dfbeb57d043a0dfa",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "publishedAt": "2026-12-30T16:47:55+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "dec5897f0931b2e803c1",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "publishedAt": "2026-12-30T16:36:58+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "9af5ad84338567616f54",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T16:21:32+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "52c1a5e299e933fc6914",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T15:59:01+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "80f8922822e11db696a6",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "publishedAt": "2026-12-30T15:11:40+00:00",
+      "category": "security",
+      "importance": "high"
+    },
+    {
+      "id": "ba10dc33670e67e07e01",
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "publishedAt": "2026-12-30T15:00:53+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "3d0f9fce70c88e61ef87",
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T13:48:57+00:00",
+      "category": "market",
+      "importance": "medium"
+    },
+    {
+      "id": "2694ba83d6366e206623",
+      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T13:07:52+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "6d76a6f4fa6a738d9f93",
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T13:03:00+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "c51a07bc66bd664c6638",
+      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+      "publishedAt": "2026-12-30T11:55:26+00:00",
+      "category": "exchange",
+      "importance": "low"
+    },
+    {
+      "id": "6da0dcb72d12c5d0ecc9",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T11:44:23+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "17c2ffb8cfb1e8d86da1",
       "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
@@ -957,149 +1100,6 @@
       "publishedAt": "2026-12-25T18:00:00+00:00",
       "category": "btc",
       "importance": "medium"
-    },
-    {
-      "id": "33db26e2fa97dc313e06",
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "publishedAt": "2026-12-25T17:00:00+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "4aa1a2ac26e1257b4016",
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T16:04:58+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "c2b00e21273af5f66fc1",
-      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-      "publishedAt": "2026-12-25T16:01:04+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "dd265b9549c60e3686bf",
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "publishedAt": "2026-12-25T15:00:00+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "ed1b2807dea14921235a",
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "publishedAt": "2026-12-25T14:24:30+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "eba74a5dee01c7da9980",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T13:31:41+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "e1da5b242f1700ac3a1c",
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "publishedAt": "2026-12-25T13:00:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "681ae567f699e6195f69",
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "publishedAt": "2026-12-25T12:30:00+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "4b31de7b4559def41e94",
-      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-      "publishedAt": "2026-12-25T11:30:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "48dfb405c0efd1083d66",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T09:42:25+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "04c178ae50cfadfaf57a",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T08:44:07+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "38ed12f7d189e1e1d42d",
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "publishedAt": "2026-12-25T06:45:19+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "a056ab97d7438dfbfc61",
-      "title": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "publishedAt": "2026-12-25T06:12:21+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
