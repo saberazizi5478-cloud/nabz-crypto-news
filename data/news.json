@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-31T14:56:05.630494+00:00",
+  "updatedAt": "2026-12-31T21:25:35.924569+00:00",
   "news": [
+    {
+      "id": "3d7288de38395ed90d99",
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "publishedAt": "2026-12-31T18:01:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "4639b5ead6e2e7cd0e3a",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-31T18:00:00+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "8f32010c6cc6707f3b45",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-31T17:32:01+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "5c6cb7786b8653fbe361",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-31T16:59:29+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "16ea6d26c29bb34b4300",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
+      "publishedAt": "2026-12-31T16:02:46+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "8638064559b6cf88e636",
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
+      "publishedAt": "2026-12-31T16:02:11+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "8d59a46ae7c74ea61fb3",
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "publishedAt": "2026-12-31T16:01:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "7fd77e93ff8d1d0ae9e2",
+      "title": "Crypto's center of gravity moves to New York",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "publishedAt": "2026-12-31T15:00:00+00:00",
+      "category": "market",
+      "importance": "low"
+    },
     {
       "id": "edfe6abefe98dc76c032",
       "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
@@ -1010,94 +1098,6 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-28T10:36:35+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "e7e0f9584894df7a9381",
-      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-      "summary": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T10:02:14+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "2bb23fc0b6349d6bfd82",
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "publishedAt": "2026-12-28T08:35:30+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "eaf129a51a5a3e6a261e",
-      "title": "China warns of crypto mining malware targeting AI developers",
-      "summary": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T08:33:45+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "7fc5f565544efc585955",
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "publishedAt": "2026-12-28T07:54:30+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "9180f81948b99d8ad82c",
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "publishedAt": "2026-12-28T07:07:51+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "84a6696dfb14c4bbf538",
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-      "publishedAt": "2026-12-28T05:08:50+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "a3f6f584a3db16d80482",
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-      "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T04:50:19+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "053272d475e202bead26",
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "publishedAt": "2026-12-28T04:04:25+00:00",
       "category": "btc",
       "importance": "low"
     }
