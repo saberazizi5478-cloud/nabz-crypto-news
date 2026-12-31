@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-31T00:08:48.388514+00:00",
+  "updatedAt": "2026-12-31T06:32:22.660490+00:00",
   "news": [
+    {
+      "id": "7c8af7ab5a8df7e14613",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-31T05:09:07+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "f1e53edfb6347b387fd5",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "publishedAt": "2026-12-31T04:39:51+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "ac4ad38835e735696053",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-31T02:14:05+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "cf9309e27d18f5db71de",
       "title": "US agencies name cryptographic algorithms at risk from AI advances",
@@ -1065,39 +1098,6 @@
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "2026-12-27T14:00:00+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "3a140430400acf292ecc",
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-27T12:00:00+00:00",
-      "category": "btc",
-      "importance": "medium"
-    },
-    {
-      "id": "e3422f223132efad914b",
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-26T18:00:00+00:00",
-      "category": "usdt",
-      "importance": "low"
-    },
-    {
-      "id": "3fabaaaac2a45a5557e3",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "publishedAt": "2026-12-26T17:30:00+00:00",
       "category": "btc",
       "importance": "low"
     }
