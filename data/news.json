@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-30T18:44:17.718471+00:00",
+  "updatedAt": "2026-12-31T00:08:48.388514+00:00",
   "news": [
+    {
+      "id": "cf9309e27d18f5db71de",
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T23:26:58+00:00",
+      "category": "market",
+      "importance": "low"
+    },
+    {
+      "id": "cc49df90e43fafa34862",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T21:46:13+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "a5988209ca83dbb36b24",
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "publishedAt": "2026-12-30T21:43:03+00:00",
+      "category": "btc",
+      "importance": "medium"
+    },
+    {
+      "id": "c9fbf2f2f82eb2a64f17",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T20:04:25+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "8c2da5bb5190151b2f03",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T19:38:27+00:00",
+      "category": "usdt",
+      "importance": "low"
+    },
+    {
+      "id": "a76a7bc4c974fca28642",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-12-30T19:09:45+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
     {
       "id": "bacc8aa6b338108444e3",
       "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -1034,72 +1100,6 @@
       "publishedAt": "2026-12-26T17:30:00+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "9359f8c7195d96206b81",
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "publishedAt": "2026-12-26T12:30:00+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "db54ef1857067a76d4e4",
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-26T12:00:00+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "2edbf53892fff3b2d456",
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "publishedAt": "2026-12-26T02:00:00+00:00",
-      "category": "btc",
-      "importance": "high"
-    },
-    {
-      "id": "d08ddaf0df5cfa132949",
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T21:50:46+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "5ea782f5509fcefadbae",
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "publishedAt": "2026-12-25T18:01:02+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "709b31141c871dcd60a0",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-25T18:00:00+00:00",
-      "category": "btc",
-      "importance": "medium"
     }
   ]
 }
