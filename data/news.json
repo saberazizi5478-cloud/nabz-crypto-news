@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2027-01-01T09:51:22.315648+00:00",
+  "updatedAt": "2027-01-01T18:16:09.969204+00:00",
   "news": [
+    {
+      "id": "64f22c7edd7969074095",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "publishedAt": "2027-01-01T18:01:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "bf30c42f2c62b249a60e",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2027-01-01T17:13:39+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "99f3cefba734013140e6",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2027-01-01T16:14:13+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "15104979b6f5b3c067ff",
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "publishedAt": "2027-01-01T16:13:16+00:00",
+      "category": "regulation",
+      "importance": "high"
+    },
+    {
+      "id": "2154c7f4452f1f62b0d9",
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "publishedAt": "2027-01-01T16:01:04+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "9e6adabad56e53e17050",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "publishedAt": "2027-01-01T14:01:03+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
+    {
+      "id": "9d38dc70ef1f0ebfcc94",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2027-01-01T13:33:03+00:00",
+      "category": "btc",
+      "importance": "high"
+    },
+    {
+      "id": "8dcfa80b16357bab8729",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2027-01-01T12:20:41+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "3d7288de38395ed90d99",
       "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
@@ -1012,94 +1100,6 @@
       "publishedAt": "2026-12-28T13:48:41+00:00",
       "category": "exchange",
       "importance": "high"
-    },
-    {
-      "id": "552e43ae5e35357af6a2",
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T13:30:05+00:00",
-      "category": "btc",
-      "importance": "low"
-    },
-    {
-      "id": "9ce4d014f4a95ec32991",
-      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-      "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T13:02:24+00:00",
-      "category": "exchange",
-      "importance": "low"
-    },
-    {
-      "id": "2005a4cdcd8e07b5733f",
-      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-      "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
-      "impact": "خبر امنیتی ممکن است بر اعتماد کاربران و دارایی‌های درگیر اثر بگذارد. جزئیات و تأیید مستقل مهم است.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T12:16:09+00:00",
-      "category": "security",
-      "importance": "high"
-    },
-    {
-      "id": "19e2c95aa59617af460e",
-      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-      "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
-      "impact": "خبر به تتر یا استیبل‌کوین‌ها مربوط است. در خبرهای مربوط به پشتوانه یا حفظ برابری قیمت، اعتبار منبع مهم است.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
-      "publishedAt": "2026-12-28T12:01:03+00:00",
-      "category": "usdt",
-      "importance": "high"
-    },
-    {
-      "id": "881c56c24781215cbfeb",
-      "title": "Can crypto self-custody survive the next decade?",
-      "summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
-      "impact": "تغییرات مقرراتی ممکن است بر فعالیت شرکت‌ها و دسترسی سرمایه‌گذاران اثر بگذارد؛ نتیجه قطعی نیست.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T12:00:00+00:00",
-      "category": "regulation",
-      "importance": "high"
-    },
-    {
-      "id": "9b2e843888eecac903b4",
-      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-      "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T11:56:31+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "8469d2c71dd00f74307c",
-      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-      "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
-      "impact": "این خبر به بازار کریپتو مربوط است. برای ارزیابی اثر آن باید متن کامل و منبع اصلی بررسی شود.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T11:39:47+00:00",
-      "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "31a0789164058b90a771",
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T10:36:35+00:00",
-      "category": "btc",
-      "importance": "low"
     }
   ]
 }
