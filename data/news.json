@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:16:09.969204+00:00",
+  "updatedAt": "2027-01-01T23:51:49.126107+00:00",
   "news": [
     {
       "id": "64f22c7edd7969074095",
@@ -77,6 +77,17 @@
       "publishedAt": "2027-01-01T13:33:03+00:00",
       "category": "btc",
       "importance": "high"
+    },
+    {
+      "id": "552e43ae5e35357af6a2",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2027-01-01T13:31:03+00:00",
+      "category": "btc",
+      "importance": "low"
     },
     {
       "id": "8dcfa80b16357bab8729",
@@ -1089,17 +1100,6 @@
       "publishedAt": "2026-12-28T14:17:03+00:00",
       "category": "btc",
       "importance": "low"
-    },
-    {
-      "id": "eb136a7e946539d88fc4",
-      "title": "Vietnam grants first crypto exchange license to SCEX",
-      "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
-      "impact": "خبر مرتبط با صرافی‌ها ممکن است بر کاربران یا دسترسی به خدمات اثر بگذارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T13:48:41+00:00",
-      "category": "exchange",
-      "importance": "high"
     }
   ]
 }
