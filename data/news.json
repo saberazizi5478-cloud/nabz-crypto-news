@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T23:51:49.126107+00:00",
+  "updatedAt": "2027-01-02T06:31:49.219667+00:00",
   "news": [
+    {
+      "id": "56c2a82302e6c72eece3",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "summary": "خلاصه قابل‌دسترسی در فید خبری موجود نیست.",
+      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "publishedAt": "2027-01-02T02:25:08+00:00",
+      "category": "btc",
+      "importance": "low"
+    },
     {
       "id": "64f22c7edd7969074095",
       "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -1088,17 +1099,6 @@
       "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
       "publishedAt": "2026-12-28T15:01:03+00:00",
       "category": "market",
-      "importance": "low"
-    },
-    {
-      "id": "e1487bcc9298c34a3f9f",
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-      "impact": "خبر مرتبط با بیت‌کوین است. اثر واقعی آن به جزئیات خبر و واکنش بازار بستگی دارد.",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-12-28T14:17:03+00:00",
-      "category": "btc",
       "importance": "low"
     }
   ]
